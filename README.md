@@ -14,7 +14,7 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 |---|---|---|
 | Layer 0 | Clean and engineer the data | pandas |
 | Layer 1 | How does each genre's regional mix differ, and which combinations offer the best risk/return? | EDA |
-| Layer 2 | What sales premium does each genre × region pair carry, controlling for platform, console lifecycle and franchise? | Regression |
+| Layer 2 | What sales premium does each genre × region pair carry, controlling for platform, console lifecycle and franchise? | Two-part regression: logistic (reach) + OLS (performance) |
 | Layer 3 | How do the top combinations move across the console-generation cycle, and what's the outlook for the next cycle? | Time series forecasting |
 | Layer 4 | Which publishers are dominant, steady or fading, and which are strongest in the top combinations? | RFM (Recency, Frequency, Magnitude) + K-means |
 | Final Insights | Where to invest, with whom, and roughly how much it's worth | Synthesis + unit-to-dollar conversion |
@@ -45,7 +45,7 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 |---|---|
 | Layer 0: Cleaning | Done |
 | Layer 1: EDA | Done |
-| Layer 2: Regression | |
+| Layer 2: Regression | Done |
 | Layer 3: Time series | |
 | Layer 4: RFM + K-means | |
 | Final Insights | |
@@ -68,4 +68,4 @@ We originally planned eight analyses. We cut title-level clustering, publisher c
 ## Things to watch out for
 
 - In `releases_long.csv`, the `region` column uses full names (`North America`, etc.) because `pd.read_csv` reads the string `"NA"` as missing.
-- Many release × region rows have 0 sales. If the regression residuals look bad, consider a two-part model or a Tweedie GLM.
+- Many release × region rows have 0 sales (65% in Japan), which is why Layer 2 is a two-part model. PC is effectively untracked in Japan.
