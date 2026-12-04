@@ -1,5 +1,7 @@
 # Video Game Sales: Data Mining Pipeline
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/j0793/video-game-sales/blob/main/notebooks/video_game_sales_pipeline.ipynb)
+
 CAP4767 Data Mining final project. Team: Fabiola Laplante, Kaitlin Isern, Julian Jimenez, Mackenzie Fletcher.
 
 The project runs a data mining pipeline on the [Kaggle video game sales dataset](https://www.kaggle.com/code/gulsahdemiryurek/video-game-sales-exploratory-data-analysis/input?select=vgsales.csv) (VGChartz, about 16.6k releases, sales in millions of units). We take the role of the analytics team at a video game consulting firm advising clients on where to invest. The data ends in 2016, so the goal is a well-supported historical read of the market, not a current recommendation.
@@ -30,19 +32,20 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 ```
 data/
   vgsales.csv                       # raw data, never edited
-  processed/                        # tables exported by the notebook
+  processed/                        # tables exported by the notebook (releases, releases_long,
+                                    #   titles, genre_region_metrics)
 notebooks/
   video_game_sales_pipeline.ipynb   # the full pipeline
 ```
 
-The notebook runs in Colab as-is. If there's no local copy of the data, it reads the raw CSV from this repo on GitHub, so **the repo must stay public**.
+The notebook runs in Colab as-is: use the badge above, which always opens the latest pushed version. If there's no local copy of the data, it reads the raw CSV from this repo on GitHub, so **the repo must stay public**.
 
 ## Status
 
 | Section | Status |
 |---|---|
 | Layer 0: Cleaning | Done |
-| Layer 1: EDA | |
+| Layer 1: EDA | Done |
 | Layer 2: Regression | |
 | Layer 3: Time series | |
 | Layer 4: RFM + K-means | |
