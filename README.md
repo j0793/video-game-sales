@@ -32,7 +32,7 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 ```
 data/
   vgsales.csv                       # raw data, never edited
-  processed/                        # results tables for the memo/slides, exported once at the end
+  processed/                        # results tables for the memo/slides (written by the last cell)
 notebooks/
   video_game_sales_pipeline.ipynb   # the full pipeline
 ```
@@ -48,7 +48,7 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 | Layer 2: Regression | Done |
 | Layer 3: Time series | Done |
 | Layer 4: RFM + K-means | Done |
-| Final Insights | |
+| Final Insights | Done (cleanup pass pending) |
 
 ## Data decisions
 
