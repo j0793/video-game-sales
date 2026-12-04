@@ -32,8 +32,7 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 ```
 data/
   vgsales.csv                       # raw data, never edited
-  processed/                        # tables exported by the notebook (releases, releases_long,
-                                    #   titles, genre_region_metrics)
+  processed/                        # results tables for the memo/slides, exported once at the end
 notebooks/
   video_game_sales_pipeline.ipynb   # the full pipeline
 ```
