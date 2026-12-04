@@ -46,7 +46,7 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 | Layer 0: Cleaning | Done |
 | Layer 1: EDA | Done |
 | Layer 2: Regression | Done |
-| Layer 3: Time series | |
+| Layer 3: Time series | Done |
 | Layer 4: RFM + K-means | |
 | Final Insights | |
 
@@ -59,6 +59,7 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 - **Skew:** the median release sells 0.17M and only 12.5% reach 1M or more, so models use `log1p(sales)`.
 - **Platforms:** the 31 platforms are grouped into 8 families and console generations. `lifecycle_yr` (years since the platform launched) drives the console-cycle analysis.
 - **Franchises** are derived from game names with a heuristic plus manual fixes (3 or more titles per franchise) and are used as a control variable.
+- **Forecasts use share, not totals.** Layer 3 forecasts each genre's share of its region's yearly sales, which is far less affected by the 2012 coverage break than total sales.
 - **Units, not dollars.** The memo converts units to dollars using a cited average selling price, shown as a low/high range.
 
 ## Scope notes
