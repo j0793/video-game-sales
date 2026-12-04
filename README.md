@@ -47,7 +47,7 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 | Layer 1: EDA | Done |
 | Layer 2: Regression | Done |
 | Layer 3: Time series | Done |
-| Layer 4: RFM + K-means | |
+| Layer 4: RFM + K-means | Done |
 | Final Insights | |
 
 ## Data decisions
