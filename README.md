@@ -30,7 +30,7 @@ notebooks/
   video_game_sales_pipeline.ipynb   # full pipeline, one section per layer
 ```
 
-Run the notebook from top to bottom. Layer 0 writes the processed tables, which later layers read.
+The notebook needs to run from top to bottom. Layer 0 writes the processed tables, which later layers read.
 
 ## Pipeline
 
