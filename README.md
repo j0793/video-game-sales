@@ -24,7 +24,7 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 | # | Deliverable | Source |
 |---|---|---|
 | 1 | Colab notebook: full pipeline, every cell explained, including what we tried that didn't work | `notebooks/video_game_sales_pipeline.ipynb` |
-| 2 | Business memo (1–2 pages, C-suite audience, decisions and dollars) | Final Insights section + exported results |
+| 2 | Business memo (1–2 pages, C-suite audience, decisions and dollars) | Key Findings + Final Insights sections |
 | 3 | Presentation (5–8 minutes) | 3–4 headline findings from Final Insights |
 
 ## Repo structure
@@ -32,7 +32,6 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 ```
 data/
   vgsales.csv                       # raw data, never edited
-  processed/                        # results tables for the memo/slides (written by the last cell)
 notebooks/
   video_game_sales_pipeline.ipynb   # the full pipeline
 ```
