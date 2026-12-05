@@ -13,87 +13,87 @@ window.DASHBOARD_DATA = {
  "mix": [
   {
    "genre": "Role-Playing",
-   "North America": 0.37,
-   "Europe": 0.208,
-   "Japan": 0.359,
-   "Other": 0.064
+   "North America": 0.3697,
+   "Europe": 0.2078,
+   "Japan": 0.3586,
+   "Other": 0.0639
   },
   {
    "genre": "Strategy",
-   "North America": 0.4,
-   "Europe": 0.258,
-   "Japan": 0.277,
-   "Other": 0.066
+   "North America": 0.3996,
+   "Europe": 0.2575,
+   "Japan": 0.2767,
+   "Other": 0.0662
   },
   {
    "genre": "Adventure",
-   "North America": 0.444,
-   "Europe": 0.265,
-   "Japan": 0.215,
+   "North America": 0.4439,
+   "Europe": 0.2653,
+   "Japan": 0.2148,
    "Other": 0.076
   },
   {
    "genre": "Puzzle",
-   "North America": 0.454,
-   "Europe": 0.27,
-   "Japan": 0.206,
-   "Other": 0.069
+   "North America": 0.4543,
+   "Europe": 0.2704,
+   "Japan": 0.2064,
+   "Other": 0.0689
   },
   {
    "genre": "Fighting",
-   "North America": 0.512,
-   "Europe": 0.235,
-   "Japan": 0.166,
+   "North America": 0.5116,
+   "Europe": 0.2353,
+   "Japan": 0.1662,
    "Other": 0.087
   },
   {
    "genre": "Simulation",
-   "North America": 0.473,
-   "Europe": 0.291,
-   "Japan": 0.154,
-   "Other": 0.082
+   "North America": 0.4731,
+   "Europe": 0.2913,
+   "Japan": 0.1535,
+   "Other": 0.0821
   },
   {
    "genre": "Misc",
-   "North America": 0.509,
-   "Europe": 0.272,
-   "Japan": 0.125,
-   "Other": 0.095
+   "North America": 0.5089,
+   "Europe": 0.2716,
+   "Japan": 0.1247,
+   "Other": 0.0948
   },
   {
    "genre": "Platform",
-   "North America": 0.522,
-   "Europe": 0.278,
-   "Japan": 0.125,
-   "Other": 0.075
+   "North America": 0.5216,
+   "Europe": 0.2784,
+   "Japan": 0.1245,
+   "Other": 0.0755
   },
   {
    "genre": "Sports",
-   "North America": 0.525,
-   "Europe": 0.285,
-   "Japan": 0.085,
+   "North America": 0.5253,
+   "Europe": 0.2853,
+   "Japan": 0.0853,
    "Other": 0.104
   },
   {
    "genre": "Action",
-   "North America": 0.502,
-   "Europe": 0.307,
-   "Japan": 0.078,
-   "Other": 0.112
+   "North America": 0.5023,
+   "Europe": 0.3071,
+   "Japan": 0.0784,
+   "Other": 0.1123
   },
   {
    "genre": "Racing",
-   "North America": 0.497,
+   "North America": 0.4967,
    "Europe": 0.33,
-   "Japan": 0.065,
-   "Other": 0.109
+   "Japan": 0.0646,
+   "Other": 0.1088
   },
   {
    "genre": "Shooter",
-   "North America": 0.553,
-   "Europe": 0.314,
-   "Japan": 0.03,
-   "Other": 0.103
+   "North America": 0.5527,
+   "Europe": 0.3137,
+   "Japan": 0.0302,
+   "Other": 0.1035
   }
  ],
  "sizing": [

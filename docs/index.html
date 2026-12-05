@@ -26,7 +26,6 @@
   .lede { font-size: clamp(14px, 1.2vw, 19px); color: var(--ink-2); line-height: 1.4; max-width: 90ch; margin-top: .8vh; }
   .body { display: grid; gap: 1.6vw; min-height: 0; }
   .two { grid-template-columns: 1.6fr 1fr; align-items: stretch; }
-  .halves { grid-template-columns: 1fr 1fr; align-items: stretch; }
   .chart-card { background: var(--card); border: 1px solid var(--grid); border-radius: 10px; padding: 1.8vh 1.3vw; min-height: 0; display: flex; flex-direction: column; }
   .chart-title { font-size: clamp(13px, 1.1vw, 16px); font-weight: 600; margin-bottom: .6vh; }
   .chart-sub { font-size: clamp(11px, .9vw, 13px); color: var(--ink-3); margin-bottom: 1vh; }
@@ -71,7 +70,7 @@
   @media (max-width: 900px) {   /* phones: plain scrolling page, every section visible */
     body { overflow: auto; } #deck { position: static; }
     section { position: static; opacity: 1; visibility: visible; min-height: 100vh; }
-    .two, .halves, .answer { grid-template-columns: 1fr; }
+    .two, .answer { grid-template-columns: 1fr; }
     #dots, #hud { display: none; }
   }
 </style>
@@ -122,7 +121,7 @@
     <div>
       <div class="kicker">2 · Where the money is</div>
       <h2 id="money-h"></h2>
-      <p class="lede">Only Action and Shooter combine above-average sales per release with a rising share of their market. Japan Role-Playing holds steady; Platform is shrinking.</p>
+      <p class="lede">Of the strongest markets, only Action and Shooter also gain share in the Western regions. Japan Role-Playing holds steady; Platform is shrinking.</p>
     </div>
     <div class="body two">
       <div class="chart-card">
@@ -191,7 +190,7 @@
     </div>
     <div class="body two">
       <ol class="recs">
-        <li><div><b>Shooter: partner.</b> <span>The edge is the genre's, but Activision holds about 30% of each Western market. Co-publish rather than compete head-on.</span></div></li>
+        <li><div><b>Shooter: partner.</b> <span>The edge is the genre's, but Activision holds about 30% of each Western market. Co-publish rather than compete head&#8209;on.</span></div></li>
         <li><div><b>Action: enter directly.</b> <span>No publisher dominates; Take-Two and Ubisoft are the benchmarks.</span></div></li>
         <li><div><b>Japan Role-Playing: partner locally</b> <span>with Nintendo or Square Enix.</span></div></li>
         <li><div><b>Greenlight rule:</b> <span>ship only in a console's first four years.</span></div></li>
@@ -203,7 +202,7 @@
         <table class="partners" id="t-partners"></table>
       </div>
     </div>
-    <div class="foot"><span>Limits: VGChartz data ends 2014, mostly physical retail · dollars = units × US average retail price · association, not causation</span></div>
+    <div class="foot"><span id="src-6"></span></div>
   </section>
 </div>
 
@@ -246,9 +245,9 @@
   const na5 = D.timing.year5_effect["North America"];
   const naCost = D.timing.per_release.filter(r => r.region === "North America").map(r => r.late_cost_m);
   $("q-scale").textContent = `${D.meta.releases.toLocaleString("en-US")} game releases, ${D.meta.window}, ${D.meta.genres} genres, 4 regions.`;
-  $("a1").textContent = `Strong per title and growing: $${g.now.toFixed(1)}B a year now, about $${g.y2020.toFixed(1)}B by 2020.`;
-  $("a2").textContent = `The strongest single market: ${jp.idx.toFixed(1)}× the average Japanese release, a steady share of that market.`;
-  $("a3").textContent = `A North American release in year 5 sells ${Math.round(-na5 * 100)}% less, about $${Math.round(Math.max(...naCost))}M per title.`;
+  $("a1").textContent = "Retail sales per year, now vs. 2020: strong per title and gaining share in North America, Europe and other markets.";
+  $("a2").textContent = "Sales per release vs. the average Japanese release, after controls: the strongest single market in the data.";
+  $("a3").textContent = `Sales for a North American release in a console's fifth year vs. at launch, about $${Math.round(Math.max(...naCost))}M per title.`;
   $("b1").textContent = `$${g.now.toFixed(1)}B → $${g.y2020.toFixed(1)}B`;
   $("b2").textContent = `${jp.idx.toFixed(1)}×`;
   $("b3").textContent = pct(na5);
@@ -310,6 +309,7 @@
   const jpRpg = D.sizing.find(r => r.region === "Japan" && r.genre === "Role-Playing");
   $("m3").textContent = `$${jpRpg.now.toFixed(1)}B`;
   $("m3l").textContent = "Japan Role-Playing per year, flat through 2020";
+  $("src-6").textContent = `Data: ${D.meta.source}. Limits: data ends 2014, mostly physical retail · dollars = units × US average retail price · association, not causation.`;
   $("src-3").textContent = `Retail value = VGChartz units × $${D.meta.asp.base} average US retail price (range $${D.meta.asp.low}–${D.meta.asp.high}; NPD estimates 2008–11). Retail sales, not publisher revenue.`;
   (() => {
     const rows = [...D.sizing].sort((a, b) => b.y2020 - a.y2020);
