@@ -2,6 +2,9 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/j0793/video-game-sales/blob/main/notebooks/video_game_sales_pipeline.ipynb)
 
+**Presentation:** https://j0793.github.io/video-game-sales/ (arrow keys or Space to advance, `T` resets the timer)
+**Business memo (PDF):** https://j0793.github.io/video-game-sales/memo.pdf
+
 CAP4767 Data Mining final project. Team: Fabiola Laplante, Kaitlin Isern, Julian Jimenez, Mackenzie Fletcher.
 
 The project runs a data mining pipeline on the [Kaggle video game sales dataset](https://www.kaggle.com/code/gulsahdemiryurek/video-game-sales-exploratory-data-analysis/input?select=vgsales.csv) (VGChartz, about 16.6k releases, sales in millions of units). We take the role of the analytics team at a video game consulting firm advising clients on where to invest. The data ends in 2016, so the goal is a well-supported historical read of the market, not a current recommendation.
@@ -24,14 +27,18 @@ The project runs a data mining pipeline on the [Kaggle video game sales dataset]
 | # | Deliverable | Source |
 |---|---|---|
 | 1 | Colab notebook: full pipeline, every cell explained, including what we tried that didn't work | `notebooks/video_game_sales_pipeline.ipynb` |
-| 2 | Business memo (1–2 pages, C-suite audience, decisions and dollars) | Key Findings + Final Insights sections |
-| 3 | Presentation (5–8 minutes) | 3–4 headline findings from Final Insights |
+| 2 | Business memo (1–2 pages, C-suite audience, decisions and dollars) | `docs/memo.pdf` |
+| 3 | Presentation (5–8 minutes) | `docs/` site on GitHub Pages, built from notebook cell F.6 |
 
 ## Repo structure
 
 ```
 data/
   vgsales.csv                       # raw data, never edited
+docs/                               # presentation site (GitHub Pages)
+  index.html                        # six-section story with arrow-key navigation
+  data.js                           # numbers the page shows, written by notebook cell F.6
+  memo.pdf                          # two-page business memo for the C-suite
 notebooks/
   video_game_sales_pipeline.ipynb   # the full pipeline
 ```
@@ -64,6 +71,10 @@ The notebook runs in Colab as-is: use the badge above, which always opens the la
 ## Scope notes
 
 We originally planned eight analyses. We cut title-level clustering, publisher churn modeling (churn labels were unreliable around the 2012 coverage break) and a neural network gap model. The focus is the story the memo and the presentation can carry.
+
+## Updating the presentation
+
+The page reads every number from `docs/data.js`. After a change to the notebook, run it inside a local clone of the repo (Jupyter or VS Code): cell F.6 rewrites `docs/data.js`, then commit it. In Colab, F.6 only displays the numbers.
 
 ## Things to watch out for
 
